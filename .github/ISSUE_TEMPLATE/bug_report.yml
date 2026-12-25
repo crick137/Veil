@@ -1,0 +1,27 @@
+name: Bug Report
+description: Report a bug in Veil
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options:
+        - Windows x64
+        - Android arm64
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Veil Version
+      placeholder: v1.0.0
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Steps to reproduce and expected behavior.
+    validations:
+      required: true

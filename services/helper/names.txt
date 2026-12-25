@@ -1,0 +1,5 @@
+HELPER_SERVICE_NAME=VeilHelperService
+HELPER_PORT_KEY=SYSTEM\CurrentControlSet\Services\VeilHelperService\Runtime
+HELPER_PORT_VALUE=Port
+HELPER_UNIT_PATH=/etc/systemd/system/veil-helper.service
+HELPER_SOCKET_PATH=/run/veil/helper.sock
