@@ -94,7 +94,7 @@ Get the latest prebuilt binaries directly from [GitHub Releases](https://github.
 
 ## Build from source
 
-Prerequisites: [Flutter](https://docs.flutter.dev/get-started/install) (3.32+), [Rust](https://rustup.rs/) (stable), Visual Studio 2022 C++ Desktop workload (Windows), Python 3.11+ with PyInstaller (`sidecar/veil_browser`), and Android SDK/NDK (Android).
+Prerequisites: [Flutter](https://docs.flutter.dev/get-started/install) (stable channel; see the SDK constraint in `pubspec.yaml`), [Rust](https://rustup.rs/) (stable), Visual Studio 2022 C++ Desktop workload (Windows), Python 3.11+ with PyInstaller (`sidecar/veil_browser`), and Android SDK/NDK (Android).
 
 ```bash
 git clone https://github.com/crick137/Veil.git
@@ -128,6 +128,10 @@ flutter build apk --release --target-platform android-arm64 --dart-define=APP_EN
 2. **Prohibited Activities:** Do **not** use this software for fraud, identity theft, account abuse, spam, unauthorized intrusion, bypassing lawful controls, or any activity that violates applicable local, national, or international laws and third-party terms of service.
 3. **User Responsibility:** All generated persona records are synthetic privacy placeholders and disposable mailboxes interface with public temporary inbox providers. Users bear sole legal and ethical responsibility for their configuration, usage, and any third-party proxy servers they connect to.
 4. **No Warranty:** This software is provided **"AS IS"**, without warranty of any kind, express or implied. In no event shall the authors or contributors be liable for any direct, indirect, incidental, or consequential damages arising from its use.
+
+## Acknowledgements
+
+Veil is built on [FlClash](https://github.com/concord-net/FlClash) (GPL-3.0), a multi-platform proxy client based on ClashMeta. The OS privacy shield, Identity Studio, disposable-email module, Rust `VeilHelperService`, and C++ `VeilBrowser` isolation layer are Veil's own additions on top of that foundation. Thanks to the FlClash and ClashMeta contributors for the open-source base.
 
 ## Support & License
 
