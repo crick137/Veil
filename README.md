@@ -21,6 +21,10 @@
   <img alt="Veil privacy workstation on desktop and mobile" src="docs/assets/hero-preview.png" width="94%">
 </p>
 
+<p align="center">
+  <img alt="Demo: proxy-only leaks vs. Veil aligning timezone, GeoID, locale and WebRTC with the exit" src="docs/assets/demo.gif" width="94%">
+</p>
+
 ## Why Veil Exists
 
 **Privacy online shouldn't leak the second your IP changes.**
