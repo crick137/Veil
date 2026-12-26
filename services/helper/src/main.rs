@@ -1,4 +1,3 @@
-#![cfg_attr(windows, feature(windows_process_extensions_main_thread_handle))]
 
 #[cfg(not(any(
     all(feature = "windows-service", target_os = "windows"),
