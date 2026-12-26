@@ -22,7 +22,7 @@
 </p>
 
 <p align="center">
-  <img alt="Demo: proxy-only leaks vs. Veil aligning timezone, GeoID, locale and WebRTC with the exit" src="docs/assets/demo.gif" width="94%">
+  <img alt="Veil interactive walkthrough: switch proxy exit, auto-generate Tokyo identity, align Windows OS via Win32 FFI, and launch isolated C++ browser" src="docs/assets/demo.gif" width="94%">
 </p>
 
 ## Why Veil Exists

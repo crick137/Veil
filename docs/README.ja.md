@@ -22,6 +22,10 @@
   <img alt="Veil workstation on desktop and mobile" src="assets/hero-preview.png" width="94%" />
 </p>
 
+<p align="center">
+  <img alt="Veil デモ：出口ノード切替・ローカルアイデンティティ生成・Win32 FFI OS同期・隔離C++ブラウザ起動" src="assets/demo.gif" width="94%" />
+</p>
+
 ---
 
 ## 概要

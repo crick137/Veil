@@ -22,6 +22,10 @@
   <img alt="Veil workstation on desktop and mobile" src="assets/hero-preview.png" width="94%" />
 </p>
 
+<p align="center">
+  <img alt="Veil 데모: 프록시 출구 전환, 자동 지역 아이덴티티 생성, Win32 FFI OS 동기화 및 격리 C++ 브라우저 실행" src="assets/demo.gif" width="94%" />
+</p>
+
 ---
 
 ## 개요

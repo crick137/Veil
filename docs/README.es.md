@@ -22,6 +22,10 @@
   <img alt="Veil workstation on desktop and mobile" src="assets/hero-preview.png" width="94%" />
 </p>
 
+<p align="center">
+  <img alt="Demo de Veil: cambio de nodo proxy, generación de identidad, sincronización OS Win32 FFI y navegador C++ aislado" src="assets/demo.gif" width="94%" />
+</p>
+
 ---
 
 ## Descripción general

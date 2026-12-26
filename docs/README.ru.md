@@ -22,6 +22,10 @@
   <img alt="Veil workstation on desktop and mobile" src="assets/hero-preview.png" width="94%" />
 </p>
 
+<p align="center">
+  <img alt="Демо Veil: переключение узла, генерация профиля, синхронизация ОС через Win32 FFI и запуск изолированного C++ браузера" src="assets/demo.gif" width="94%" />
+</p>
+
 ---
 
 ## О проекте

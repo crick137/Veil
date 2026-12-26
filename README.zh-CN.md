@@ -21,6 +21,10 @@
   <img alt="Veil 隐私工作站桌面端与移动端总览" src="docs/assets/hero-preview.png" width="94%">
 </p>
 
+<p align="center">
+  <img alt="Veil 完整工作流演示：切换出口节点、自动匹配区域身份、Win32 FFI 零黑框对齐系统环境、启动隔离 C++ 浏览器" src="docs/assets/demo.gif" width="94%">
+</p>
+
 ## 为何而生
 
 **真正的数字隐私，不该在换完 IP 的下一秒就泄露。**
